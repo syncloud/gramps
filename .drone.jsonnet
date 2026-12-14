@@ -1,14 +1,14 @@
 local name = 'gramps';
 local version = '26.11.0';
 local redis = '7.0.15';
-local platform = '26.10.02';
+local platform = '26.12.01';
 local playwright = 'mcr.microsoft.com/playwright:v1.59.1-jammy';
 local store_publisher = 'stable-346';
 local python = '3.12-slim-bookworm';
 local golang = '1.25';
 local debian = 'bookworm-slim';
-local distro_default = 'bookworm';
-local distros = ['bookworm', 'buster'];
+local distro_default = 'trixie';
+local distros = ['trixie', 'bookworm'];
 
 local platform_image(distro) = 'syncloud/platform-' + distro + ':' + platform;
 
